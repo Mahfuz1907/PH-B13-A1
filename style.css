@@ -1,0 +1,408 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+}
+
+/* nav section ends here */
+nav {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 120px;
+  background-color: white;
+}
+
+nav img {
+  width: 139px;
+  height: 60px;
+}
+
+nav ul {
+  font-weight: 500;
+  font-size: 16px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  list-style: none;
+  gap: 32px;
+}
+
+nav button {
+  padding: 12px 16px;
+  background-color: #469165;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 16px;
+  color: white;
+  border: 1px solid #30b868;
+}
+/* nav section ends here */
+
+/* banner section starts here */
+header {
+  background-image: url("./assets/hero-bg.png");
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 70px 120px 134px;
+}
+
+.early-access::before {
+  content: "";
+  display: inline-block;
+  height: 10px;
+  width: 10px;
+  border-radius: 100%;
+  background-color: #469165;
+  color: #469165;
+  border: 6px solid #afeec9;
+}
+
+.early-access {
+  border-radius: 1000px;
+  padding: 8px 12px;
+  border: 1px solid white;
+  font-weight: 500;
+  font-size: 16px;
+  color: #469165;
+  background-color: white;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+}
+
+header h1 {
+  font-weight: 700;
+  font-size: 72px;
+}
+
+.think {
+  color: white;
+}
+
+.note {
+  color: #30b868;
+}
+
+header p {
+  font-size: 18px;
+  font-weight: 400;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.header-button {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+#build {
+  background-color: #469165;
+  padding: 12px 16px;
+  color: white;
+  border: 1px solid #30b868;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+#see {
+  background: none;
+  padding: 12px 16px;
+  color: white;
+  border: 1px solid white;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.fa-play {
+  color: transparent;
+  -webkit-text-stroke: 1px white;
+}
+/* banner section ends here */
+
+/* note section starts here */
+.notes {
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 44px;
+  padding: 120px;
+}
+
+.note-heading {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+}
+
+.note-heading h1 {
+  font-weight: 700;
+  font-size: 48px;
+  text-align: center;
+}
+
+.note-heading p {
+  font-weight: 400;
+  font-size: 16px;
+  text-align: center;
+  color: #627382;
+}
+
+.note-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.note-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  height: 300px;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow:
+    0 4px 8px 0 rgba(0, 0, 0, 0.2),
+    0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.card-img {
+  width: 32px;
+  height: 32px;
+}
+
+.card-img-div {
+  background-color: #f95555;
+  border-radius: 100%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.note-card h1 {
+  text-align: center;
+  font-weight: 600;
+  font-size: 24px;
+}
+
+.note-card p {
+  text-align: center;
+  font-weight: 400;
+  font-size: 16px;
+  color: #627382;
+}
+/* note section ends here */
+
+/* second brain section starts here */
+.second-brain {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 120px;
+}
+
+.second-brain-img {
+  width: 600px;
+  height: 600px;
+  border-radius: 12px;
+}
+
+.second-brain-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  gap: 2px;
+}
+
+.second-brain-content h4 {
+  font-weight: 500;
+  font-size: 16px;
+  color: #30b868;
+}
+
+.second-brain-content h1 {
+  font-weight: 700;
+  font-size: 48px;
+  color: black;
+}
+
+.second-brain-content p {
+  font-weight: 400;
+  font-size: 16px;
+  color: #627382;
+}
+
+.second-brain-content ul {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+}
+
+.second-brain-content li::before {
+  content: url(./assets/CheckCircle.png);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.second-brain-content li {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+  font-size: 16px;
+  color: black;
+}
+/* second brain section ends here */
+
+/* Challenge section starts here */
+.challenge {
+  padding: 2px 120px 120px;
+  background-color: white;
+}
+
+.ch-div {
+  padding: 80px 40px;
+  background-color: #f7f6f2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.ch-div h1 {
+  font-weight: 700;
+  font-size: 40px;
+  color: #001931;
+}
+
+.ch-div p {
+  font-weight: 400;
+  font-size: 16px;
+  color: #627382;
+}
+
+.ch-div button {
+  background-color: #469165;
+  padding: 12px 16px;
+  color: white;
+  border-radius: 4px;
+  border: 1px solid #469165;
+  font-weight: 600;
+  font-size: 16px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+/* Challenge section ends here */
+/* footer section starts here */
+footer {
+  background-color: #001931;
+  padding: 120px 120px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 80px;
+}
+
+.footer-top {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-t-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: start;
+}
+
+.footer-t-content h4 {
+  color: white;
+  font-weight: 500;
+  font-size: 20px;
+}
+
+.footer-s-logo {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: start;
+  gap: 16px;
+}
+
+.footer-s-logo div {
+  background-color: white;
+  border: 1px solid white;
+  border-radius: 50%;
+  padding: 8px;
+}
+
+.footer-s-logo i {
+  width: 10px;
+  height: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-p {
+  display: flex;
+  justify-content: center;
+  border-top: 1px solid #e5e7eb;
+}
+
+.footer-p p {
+  color: #fafafa;
+  font-weight: 400;
+  font-size: 16px;
+}
+/* footer section ends here */
